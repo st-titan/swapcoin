@@ -1,0 +1,130 @@
+{
+  "common": {
+    "close": "Close",
+    "copy": "Copy",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "continue": "Continue",
+    "back": "Back",
+    "next": "Next",
+    "done": "Done",
+    "loading": "Loading",
+    "error": "Error",
+    "success": "Success",
+    "clear": "Clear"
+  },
+  "home": {
+    "greeting": "Welcome to",
+    "title": "SwapCoin",
+    "standard": "Standard",
+    "privacy": "Privacy"
+  },
+  "nav": {
+    "swap": "Swap",
+    "history": "History",
+    "settings": "Settings"
+  },
+  "swap": {
+    "youSend": "You Send",
+    "youGet": "You Get",
+    "selectCurrency": "Select Currency",
+    "searchCurrency": "Search currency...",
+    "balance": "Balance",
+    "recipientAddress": "Recipient Address",
+    "enterAddress": "Enter wallet address",
+    "swapNow": "Swap Now",
+    "gettingQuote": "Getting quote",
+    "rate": "Rate",
+    "serviceFee": "Service Fee",
+    "networkFee": "Network Fee",
+    "youReceive": "You Receive",
+    "validUntil": "Valid until"
+  },
+  "privacy": {
+    "selectLevel": "Select Privacy Level",
+    "createPrivateSwap": "Create Private Swap",
+    "banner": {
+      "title": "Privacy Protection",
+      "description": "Your transaction will be mixed with others to break the on-chain link"
+    },
+    "standard": {
+      "title": "Standard",
+      "description": "Standard swap without mixing. Fast and low cost."
+    },
+    "enhanced": {
+      "title": "Enhanced",
+      "description": "Input mixing using CoinJoin or Tornado Cash. Recommended for most users."
+    },
+    "maximum": {
+      "title": "Maximum",
+      "description": "Double mixing (input + output) with time delays. Maximum privacy protection."
+    },
+    "protocols": {
+      "tornado": "Tornado Cash",
+      "coinjoin": "CoinJoin",
+      "internal": "Internal Pool",
+      "coinparty": "CoinParty",
+      "bothSides": "Both Sides"
+    },
+    "mixing": {
+      "title": "Privacy Mixing"
+    },
+    "anonymitySet": "Anonymity Set",
+    "anonymityScore": "Anonymity Score"
+  },
+  "order": {
+    "loading": "Loading order",
+    "progress": "Order Progress",
+    "sendDeposit": "Send Deposit",
+    "sendExactly": "Please send exactly",
+    "depositAddress": "Deposit Address",
+    "details": "Order Details",
+    "youSend": "You Send",
+    "youGet": "You Get",
+    "rate": "Exchange Rate",
+    "recipient": "Recipient",
+    "privacyLevel": "Privacy Level",
+    "needHelp": "Need Help?"
+  },
+  "aiAgent": {
+    "name": "SwapCoin AI",
+    "online": "Online",
+    "welcome": "👋 Hi! I'm your SwapCoin AI assistant. I can help you:\n\n• Get price quotes\n• Create swaps (standard or privacy)\n• Check order status\n• View your history\n\nWhat would you like to do?",
+    "inputPlaceholder": "Type your message...",
+    "error": "I'm sorry, I encountered an error. Please try again.",
+    "voiceListening": "Listening...",
+    "voiceError": "Could not understand. Please try again."
+  },
+  "settings": {
+    "appearance": "Appearance",
+    "darkMode": "Dark Mode",
+    "language": "Language",
+    "privacy": "Privacy",
+    "biometricAuth": "Biometric Authentication",
+    "hideBalance": "Hide Balance",
+    "notifications": "Notifications",
+    "orderUpdates": "Order Updates",
+    "priceAlerts": "Price Alerts",
+    "about": "About",
+    "version": "Version",
+    "terms": "Terms of Service",
+    "privacyPolicy": "Privacy Policy"
+  },
+  "notifications": {
+    "orderCreated": "Order Created",
+    "depositConfirmed": "Deposit Confirmed",
+    "swapCompleted": "Swap Completed",
+    "mixingProgress": "Mixing Progress",
+    "priceAlert": "Price Alert"
+  },
+  "biometric": {
+    "title": "Biometric Authentication",
+    "description": "Use Face ID or fingerprint to secure your transactions",
+    "setup": "Setup Biometric",
+    "confirmTransaction": "Confirm Transaction",
+    "confirmAction": "Confirm Action",
+    "unlock": "Unlock SwapCoin",
+    "failed": "Authentication failed",
+    "notAvailable": "Biometric authentication not available"
+  }
+}

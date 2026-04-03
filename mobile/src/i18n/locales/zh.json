@@ -1,0 +1,130 @@
+{
+  "common": {
+    "close": "关闭",
+    "copy": "复制",
+    "cancel": "取消",
+    "confirm": "确认",
+    "continue": "继续",
+    "back": "返回",
+    "next": "下一步",
+    "done": "完成",
+    "loading": "加载中",
+    "error": "错误",
+    "success": "成功",
+    "clear": "清除"
+  },
+  "home": {
+    "greeting": "欢迎来到",
+    "title": "SwapCoin",
+    "standard": "标准",
+    "privacy": "隐私"
+  },
+  "nav": {
+    "swap": "交换",
+    "history": "历史",
+    "settings": "设置"
+  },
+  "swap": {
+    "youSend": "您发送",
+    "youGet": "您获得",
+    "selectCurrency": "选择币种",
+    "searchCurrency": "搜索币种...",
+    "balance": "余额",
+    "recipientAddress": "接收地址",
+    "enterAddress": "输入钱包地址",
+    "swapNow": "立即交换",
+    "gettingQuote": "获取报价中",
+    "rate": "汇率",
+    "serviceFee": "服务费",
+    "networkFee": "网络费",
+    "youReceive": "您将收到",
+    "validUntil": "有效期至"
+  },
+  "privacy": {
+    "selectLevel": "选择隐私级别",
+    "createPrivateSwap": "创建隐私交换",
+    "banner": {
+      "title": "隐私保护",
+      "description": "您的交易将与其他用户混合，打破链上关联"
+    },
+    "standard": {
+      "title": "标准",
+      "description": "标准交换，不混币。快速且成本低。"
+    },
+    "enhanced": {
+      "title": "增强",
+      "description": "使用 CoinJoin 或 Tornado Cash 进行输入混币。推荐给大多数用户。"
+    },
+    "maximum": {
+      "title": "最大",
+      "description": "双重混币（输入+输出）加时间延迟。最大隐私保护。"
+    },
+    "protocols": {
+      "tornado": "Tornado Cash",
+      "coinjoin": "CoinJoin",
+      "internal": "内部池",
+      "coinparty": "CoinParty",
+      "bothSides": "双向混币"
+    },
+    "mixing": {
+      "title": "隐私混币"
+    },
+    "anonymitySet": "匿名集",
+    "anonymityScore": "匿名评分"
+  },
+  "order": {
+    "loading": "加载订单中",
+    "progress": "订单进度",
+    "sendDeposit": "发送存款",
+    "sendExactly": "请准确发送",
+    "depositAddress": "存款地址",
+    "details": "订单详情",
+    "youSend": "您发送",
+    "youGet": "您获得",
+    "rate": "汇率",
+    "recipient": "接收方",
+    "privacyLevel": "隐私级别",
+    "needHelp": "需要帮助？"
+  },
+  "aiAgent": {
+    "name": "SwapCoin AI",
+    "online": "在线",
+    "welcome": "👋 您好！我是您的 SwapCoin AI 助手。我可以帮您：\n\n• 获取价格报价\n• 创建交换（标准或隐私）\n• 查询订单状态\n• 查看历史记录\n\n您想做什么？",
+    "inputPlaceholder": "输入消息...",
+    "error": "抱歉，我遇到了错误。请再试一次。",
+    "voiceListening": "正在聆听...",
+    "voiceError": "无法理解。请再试一次。"
+  },
+  "settings": {
+    "appearance": "外观",
+    "darkMode": "深色模式",
+    "language": "语言",
+    "privacy": "隐私",
+    "biometricAuth": "生物识别认证",
+    "hideBalance": "隐藏余额",
+    "notifications": "通知",
+    "orderUpdates": "订单更新",
+    "priceAlerts": "价格提醒",
+    "about": "关于",
+    "version": "版本",
+    "terms": "服务条款",
+    "privacyPolicy": "隐私政策"
+  },
+  "notifications": {
+    "orderCreated": "订单已创建",
+    "depositConfirmed": "存款已确认",
+    "swapCompleted": "交换完成",
+    "mixingProgress": "混币进度",
+    "priceAlert": "价格提醒"
+  },
+  "biometric": {
+    "title": "生物识别认证",
+    "description": "使用面容 ID 或指纹保护您的交易",
+    "setup": "设置生物识别",
+    "confirmTransaction": "确认交易",
+    "confirmAction": "确认操作",
+    "unlock": "解锁 SwapCoin",
+    "failed": "认证失败",
+    "notAvailable": "生物识别认证不可用"
+  }
+}

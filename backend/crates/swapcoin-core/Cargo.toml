@@ -1,0 +1,16 @@
+[package]
+name = "swapcoin-core"
+version = "1.0.0"
+edition = "2021"
+
+[dependencies]
+serde = { workspace = true }
+serde_json = { workspace = true }
+chrono = { workspace = true }
+uuid = { workspace = true }
+thiserror = { workspace = true }
+async-trait = { workspace = true }
+ethers = { workspace = true }
+bigdecimal = { workspace = true }
+sqlx = { workspace = true }
+axum = { workspace = true }

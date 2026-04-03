@@ -1,0 +1,21 @@
+[package]
+name = "swapcoin-worker"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+tokio = { version = "1.35", features = ["full"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+chrono = { version = "0.4", features = ["serde"] }
+anyhow = "1.0"
+tracing = "0.1"
+futures = "0.3"
+redis = { version = "0.24", features = ["tokio-comp"] }
+sqlx = { version = "0.7", features = ["runtime-tokio", "postgres", "chrono"] }
+uuid = { version = "1.6", features = ["v4"] }
+tokio-cron-scheduler = "0.9"
+
+swapcoin-core = { path = "../swapcoin-core" }
+swapcoin-pricing = { path = "../swapcoin-pricing" }
+swapcoin-wallet = { path = "../swapcoin-wallet" }

@@ -1,0 +1,161 @@
+# =============================================================================
+# General
+# =============================================================================
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE and Editor files
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+*.sublime-project
+*.sublime-workspace
+.project
+.classpath
+.settings/
+
+# Environment variables and secrets
+.env
+.env.local
+.env.*.local
+.env.development
+.env.test
+.env.production
+*.pem
+*.key
+secrets/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.temp
+*.pid
+*.seed
+*.pid.lock
+
+# =============================================================================
+# Rust / Backend
+# =============================================================================
+# Build output
+backend/target/
+backend/**/target/
+**/*.rs.bk
+*.pdb
+
+# Cargo
+backend/Cargo.lock
+!backend/**/Cargo.lock
+
+# =============================================================================
+# Node.js / Frontend / Mobile
+# =============================================================================
+# Dependencies
+frontend/node_modules/
+mobile/node_modules/
+admin/node_modules/
+ai-agents/node_modules/
+node_modules/
+
+# Build output
+frontend/.next/
+frontend/out/
+frontend/dist/
+frontend/build/
+
+mobile/.expo/
+mobile/dist/
+mobile/build/
+
+admin/dist/
+admin/build/
+
+# Next.js
+frontend/.next/
+frontend/out/
+
+# Expo
+mobile/.expo/
+mobile/web-build/
+
+# =============================================================================
+# Smart Contracts
+# =============================================================================
+smart-contracts/**/node_modules/
+smart-contracts/**/cache/
+smart-contracts/**/artifacts/
+smart-contracts/**/typechain/
+smart-contracts/**/typechain-types/
+smart-contracts/**/build/
+smart-contracts/**/*.log
+
+# Hardhat
+smart-contracts/**/cache/
+smart-contracts/**/artifacts/
+
+# Foundry
+smart-contracts/**/out/
+smart-contracts/**/cache/
+
+# =============================================================================
+# Docker
+# =============================================================================
+# Docker volumes (if using local volumes)
+docker-volumes/
+
+# =============================================================================
+# Kubernetes
+# =============================================================================
+k8s/secrets/
+*.kubeconfig
+
+# =============================================================================
+# Testing
+# =============================================================================
+coverage/
+.nyc_output/
+*.lcov
+
+# =============================================================================
+# Misc
+# =============================================================================
+# Local development files
+.local/
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Backup files
+*.bak
+*.backup
+
+# =============================================================================
+# Project Specific
+# =============================================================================
+# Ignore compiled binaries in root
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Ignore any local config overrides
+config.local.*
