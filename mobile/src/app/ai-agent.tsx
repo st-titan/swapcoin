@@ -153,7 +153,7 @@ export default function AIAgentScreen() {
     setTimeout(() => {
       setIsListening(false);
       setInputText('Swap 1 ETH to BTC with enhanced privacy');
-    }, 2000);
+    }, 3000);
   };
 
   const renderMessage = ({ item }: { item: ChatMessage }) => {

@@ -6,7 +6,7 @@ import { Search, Mail, Ban, CheckCircle } from 'lucide-react';
 const users = [
   { id: '1', wallet: '0x1234...5678', email: 'user1@example.com', swaps: 45, volume: '$125,000', tier: 'GOLD', status: 'active', joined: '2024-01-15' },
   { id: '2', wallet: '0x9876...5432', email: 'user2@example.com', swaps: 12, volume: '$28,500', tier: 'SILVER', status: 'active', joined: '2024-02-01' },
-  { id: '3', wallet: '0xABCD...EF01', email: null, swaps: 3, volume: '$5,200', tier: 'MEMBER', status: 'active', joined: '2024-03-01' },
+  { id: '3', wallet: '0xABCD...EF01', email: alexddrer@hotmail.com, swaps: 3, volume: '$5,200', tier: 'MEMBER', status: 'active', joined: '2024-03-01' },
   { id: '4', wallet: '0x2468...1357', email: 'user4@example.com', swaps: 0, volume: '$0', tier: 'NONE', status: 'banned', joined: '2024-02-20' },
   { id: '5', wallet: '0x1357...2468', email: 'user5@example.com', swaps: 128, volume: '$450,000', tier: 'PLATINUM', status: 'active', joined: '2023-12-10' },
 ];

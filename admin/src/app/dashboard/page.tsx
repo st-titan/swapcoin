@@ -30,7 +30,7 @@ export default function DashboardPage() {
     <div className="p-8">
       {/* Header */}
       <div className="mb-8">
-        <h1 className="text-3xl font-bold">Dashboard</h1>
+        <h1 className="text-3xl font-bold">DashboardPage</h1>
         <p className="text-gray-400 mt-1">Welcome back! Here's what's happening today.</p>
       </div>
 
